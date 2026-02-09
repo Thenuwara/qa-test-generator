@@ -1,2 +1,5 @@
-diff --git a/src/userService.ts b/src/userService.ts
-+ added login validation
+diff --git a/src/auth/loginService.ts b/src/auth/loginService.ts
+index e69de29..4b825dc 100644
+--- a/src/auth/loginService.ts
++++ b/src/auth/loginService.ts
++ added account lock check
